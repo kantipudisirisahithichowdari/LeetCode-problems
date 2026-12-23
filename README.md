@@ -26,4 +26,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/0242-valid-anagram) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
