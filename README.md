@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/0191-number-of-1-bits) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Array
 |  |
@@ -42,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/1757-recyclable-and-low-fat-products) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/kantipudisirisahithichowdari/LeetCode-problems/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
